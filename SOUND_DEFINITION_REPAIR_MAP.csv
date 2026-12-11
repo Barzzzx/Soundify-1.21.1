@@ -1,0 +1,7 @@
+event_id,old_reference_pattern,repaired_reference_pattern,reason
+axe_impact,axe_impact4-5,axe_impact1-3,Only impact1-3 exist in restored source assets
+default_select,hotbar_select1-5,default_select1-3,Restored assets use default_select filenames
+tab_click,tab_click1-5,tab_click,Only tab_click.ogg exists in restored source assets
+concrete_walk,concrete_walk1-11,concrete1-6,Restored source has six generic concrete recordings; no separate walk set
+concrete_run,concrete_run1-11,concrete1-6,Restored source has six generic concrete recordings; no separate run set
+leaves_through,leaves_through5-7,leaves_through1-4,Only leaves_through1-4 exist in restored source assets

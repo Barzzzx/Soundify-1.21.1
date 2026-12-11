@@ -1,0 +1,24 @@
+{
+  "jar": "soundify-1.4.1+26.3.jar",
+  "total_class_entries": 422,
+  "soundify_classes": 385,
+  "mixin_count": 108,
+  "classes_not_seen_in_javap": [],
+  "class_major_versions": {
+    "69": 385
+  },
+  "source_reconstructed": [
+    "com/soundify/SoundifyReborn.java",
+    "com/soundify/client/SoundifyClient.java",
+    "com/soundify/config/ConfigStore.java",
+    "com/soundify/config/SoundifySettings.java",
+    "com/soundify/config/AudioTrimSettings.java",
+    "com/soundify/config/PitchSettings.java",
+    "com/soundify/config/ReplacementSettings.java",
+    "com/soundify/config/ConfigView.java",
+    "com/soundify/feature/combat/CombatSoundPolicy.java"
+  ],
+  "mixin_config_entries": 108,
+  "mixin_package_class_files": 111,
+  "mixin_helper_or_nested_class_files": 3
+}

@@ -1,0 +1,34 @@
+plugins {
+    id 'fabric-loom' version '1.10.5'
+}
+
+group = 'com.soundify'
+version = '1.4.1-porting-dev'
+
+base {
+    archivesName = 'Soundify-1.21.1-Fabric-Reconstruction'
+}
+
+dependencies {
+    minecraft 'com.mojang:minecraft:1.21.1'
+    mappings 'net.fabricmc:yarn:1.21.1+build.3:v2'
+    modImplementation 'net.fabricmc:fabric-loader:0.16.10'
+    modImplementation 'net.fabricmc.fabric-api:fabric-api:0.110.0+1.21.1'
+}
+
+loom { }
+
+java {
+    toolchain { languageVersion = JavaLanguageVersion.of(21) }
+    withSourcesJar()
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+    options.release = 21
+}
+
+processResources {
+    inputs.property 'version', project.version
+    filesMatching('fabric.mod.json') { expand 'version': project.version }
+}
